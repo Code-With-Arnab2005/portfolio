@@ -13,7 +13,7 @@ const dsaData = [
     url: 'https://leetcode.com/u/Arnab_Bhattacharya_2005/',
     img: 'https://cdn.simpleicons.org/leetcode/06b6d4',
     rating: '1860 (Max: 1860, Knight)',
-    problemsSolved: 750,
+    problemsSolved: 800,
     contests: 'Participated in 30+ contests',
   },
   {
@@ -28,7 +28,7 @@ const dsaData = [
     name: 'GeeksforGeeks',
     url: 'https://www.geeksforgeeks.org/user/arnabbhattacharya2005/',
     img: 'https://cdn.simpleicons.org/geeksforgeeks/06b6d4',
-    problemsSolved: 120,
+    problemsSolved: 180,
     contests: 'GFG Weekly, Biweekly',
   },
   {

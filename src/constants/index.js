@@ -33,7 +33,7 @@ const counterItems = [
   { ind: 2, value: 1.5, suffix: "+", label: "Years in Competitive Programming" },
   { ind: 3, value: 15, suffix: "+", label: "Total Projects" },
   { ind: 4, value: 7, suffix: "+", label: "Deployed Projects" },
-  { ind: 5, value: 500, suffix: "+", label: "Solved DSA and CP Problems on various platforms" },
+  { ind: 5, value: 1300, suffix: "+", label: "Solved DSA and CP Problems on various platforms" },
 ];
 
 const logoIconsList = [
