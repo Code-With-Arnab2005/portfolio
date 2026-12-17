@@ -372,6 +372,12 @@ const socialImgs = [
 
 const projects = [
   {
+    title: "Wellscreen - an overall solution for study",
+    image: "/images/wellscreen.png",
+    liveLink: "https://mental-health-prediction-tawny.vercel.app/",
+    githubLink: "https://github.com/Code-With-Arnab2005/Mental-Health-Prediction"
+  },
+  {
     title: "AI Study Companion - an overall solution for study",
     image: "/images/AIStudyCompanion.png",
     liveLink: "https://ai-study-companion-frontend.vercel.app/",
